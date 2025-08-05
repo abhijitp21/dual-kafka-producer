@@ -1,0 +1,16 @@
+cd /path/to/project
+
+# Initialize the repository (only needed if Git is not initialized)
+git init
+
+# Add your file or all changes
+git add src/main/java/com/example/kafka/service/SecondaryKafkaRetrySender.java
+
+# Commit the changes with a meaningful message
+git commit -m "Added Kafka retry sender logic with CompletableFuture"
+
+# Add a remote repository (if you haven't already added one)
+git remote add origin https://github.com/your-username/your-repository.git
+
+# Push changes to the remote repository (e.g., to the main branch)
+git push -u origin main
